@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartNotes</string>
+
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="signup_title">Registrarse</string>
+    <string name="note_list_title">Notas</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="new_note_title">Nota sin título</string>
+
+    <string name="label_email">Correo Electrónico</string>
+    <string name="label_password">Contraseña</string>
+    <string name="label_confirm_password">Confirmar Contraseña</string>
+
+    <string name="button_login">Iniciar Sesión</string>
+    <string name="button_signup">Registrarse</string>
+
+    <string name="switch_dark_mode">Modo Oscuro</string>
+
+    <string name="icon_settings">Ajustes</string>
+    <string name="icon_new_note">Nueva Nota</string>
+    <string name="icon_back">Volver</string>
+    <string name="icon_ai">Mejorar con IA</string>
+    <string name="icon_save">Guardar</string>
+
+    <string name="placeholder_note_field">Empieza a escribir tu nota...</string>
+
+    <string name="snackbar_login_success">Inicio de sesión correcto</string>
+    <string name="snackbar_login_failure">Correo electrónico o contraseña no válidos</string>
+    <string name="snackbar_signup_success">Registro correcto</string>
+    <string name="snackbar_signup_failure">Error</string>
+</resources>
